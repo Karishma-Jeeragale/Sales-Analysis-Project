@@ -93,7 +93,25 @@ These questions are explored using MySQL queries, Excel PivotTables and charts, 
 - Order and business performance analysis.
 - KPI monitoring and data-driven insights.
 
-## 7. Key Findings
+## 7. Power BI Dashboard Preview
+The Power BI dashboard provides interactive visualizations to analyze sales performance, customer purchasing behavior, product performance, and business operations.
+
+### Dashboard Screenshot 1
+![Sales Dashboard Screenshot 1](Dashboard_Screenshots/sales%20dashboard%20screenshot1.png)
+
+### Dashboard Screenshot 2
+![Sales Dashboard Screenshot 2](Dashboard_Screenshots/sales%20dashboard%20screenshot2.png)
+
+### Dashboard Screenshot 3
+![Sales Dashboard Screenshot 3](Dashboard_Screenshots/sales%20dashboard%20screenshot3.png)
+
+### Dashboard Screenshot 4
+![Sales Dashboard Screenshot 4](Dashboard_Screenshots/sales%20dashboard%20screenshot4.png)
+
+### Dashboard Screenshot 5
+![Sales Dashboard Screenshot 5](Dashboard_Screenshots/sales%20dashboard%20screenshot5.png)
+
+## 8. Key Findings
 The analysis focuses on identifying:
 - Customer purchasing and repeat-order patterns.
 - High-performing products and categories.
@@ -103,14 +121,14 @@ The analysis focuses on identifying:
 
 *Detailed numerical findings are available in the project reports and dashboard.*
 
-## 8. Project Deliverables
+## 9. Project Deliverables
 - MySQL database and SQL business analysis queries.
 - Excel analysis report and visualizations.
 - Interactive Power BI dashboard.
 - Business insights and analytical reports.
 - Project presentation.
 
-## 9. Business Recommendations
+## 10. Business Recommendations
 Based on the analytical findings, the project aims to support business decisions such as:
 - Strengthening customer retention strategies.
 - Identifying opportunities to improve product sales.
@@ -119,8 +137,8 @@ Based on the analytical findings, the project aims to support business decisions
 - Evaluating employee performance and operational efficiency.
 - Using data-driven insights to support business growth.
 
-## 10. Project Resources
+## 11. Project Resources
 All project deliverables, including SQL queries, Excel analysis, Power BI dashboard, reports and presentation, are available in this repository.
 
-## 11. Disclaimer
+## 12. Disclaimer
 This project is created for educational and portfolio purposes to demonstrate practical data analytics and business analysis skills. The findings and recommendations are based on the available project dataset.
